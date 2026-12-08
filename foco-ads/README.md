@@ -25,12 +25,11 @@ Site simples para organizar as tarefas da faculdade. A pessoa adiciona as ativid
 ## Estrutura do projeto
 
 ```
-minha-pag/
+foco-ads/
 ├── index.html     # estrutura da pagina
 ├── style.css      # estilos, tema claro/escuro e responsividade
 ├── script.js      # logica das tarefas, filtros, progresso e tema
-├── README.md      # documentacao do projeto
-└── prototipos/    # prints do projeto
+└── README.md      # documentacao do projeto
 ```
 
 ## Como cada arquivo funciona
@@ -55,31 +54,6 @@ Usa variaveis de cor definidas em `:root`. Quando o `body` recebe a classe `escu
 3. Abra o `index.html` no navegador.
 
 Nao precisa instalar nada.
-
-## Como publicar no GitHub Pages
-
-1. Suba os arquivos para um repositorio no GitHub.
-2. Va em **Settings > Pages**.
-3. Em **Branch**, escolha `main` e a pasta `/ (root)`, depois clique em **Save**.
-4. Depois de alguns minutos o site fica disponivel no link que o GitHub mostrar.
-
-## Prototipos
-
-Tela inicial:
-
-![Tela inicial](prototipos/01-tela-inicial.png)
-
-Com tarefas e progresso:
-
-![Com tarefas](prototipos/02-com-tarefas.png)
-
-Tema escuro:
-
-![Tema escuro](prototipos/03-tema-escuro.png)
-
-Versao mobile:
-
-![Mobile](prototipos/04-mobile.png)
 
 ## Creditos
 
