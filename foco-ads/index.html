@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foco ADS - Organizador de Estudos</title>
+  <meta name="description" content="Organizador de estudos para estudantes de Analise e Desenvolvimento de Sistemas.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <h1 class="logo">Foco<span>ADS</span></h1>
+      <button id="btn-tema" class="btn-tema" aria-label="Alternar tema">Escuro</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Organize seus estudos e entregue tudo no prazo</h2>
+      <p>Anote suas tarefas da faculdade, marque o que ja foi feito e acompanhe seu progresso.</p>
+    </section>
+
+    <section class="painel">
+      <form id="form-tarefa" class="form">
+        <input id="input-tarefa" type="text" placeholder="Ex: Entregar trabalho de Banco de Dados" required maxlength="80">
+        <select id="select-materia" aria-label="Materia">
+          <option>Programacao</option>
+          <option>Banco de Dados</option>
+          <option>Web</option>
+          <option>Engenharia de Software</option>
+          <option>Outra</option>
+        </select>
+        <button type="submit" class="btn">Adicionar</button>
+      </form>
+
+      <div class="progresso">
+        <div class="progresso-texto">
+          <span id="texto-progresso">0 de 0 concluidas</span>
+          <span id="percentual">0%</span>
+        </div>
+        <div class="barra"><div id="barra-preenchida" class="barra-preenchida"></div></div>
+      </div>
+
+      <div class="filtros">
+        <button class="filtro ativo" data-filtro="todas">Todas</button>
+        <button class="filtro" data-filtro="pendentes">Pendentes</button>
+        <button class="filtro" data-filtro="concluidas">Concluidas</button>
+      </div>
+
+      <ul id="lista" class="lista"></ul>
+      <p id="vazio" class="vazio">Nenhuma tarefa por aqui. Adicione a primeira!</p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>Feito por <strong>Luiz Felipe Costa</strong>, estudante de ADS, com auxilio de IA.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
